@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Trabajo Integrador</title>
+</head>
+<body>
+
+<!-- SECCION 1 -->
+
+    <section>
+        <h2>Diccionario </h2>
+        <form action="">
+            <label for="palabra">Ingrese la palabra y seleccione si quiere saber su definicion</label>
+            <input type="text" id="palabra">
+        </form>
+
+        <button type="button" id="botonDiccionario">definicion</button>        
+
+        <div 
+            id="recuadroCeleste">
+        </div>
+    </section>
+
+<!--------------->
+<!-- SECCION 2 -->
+
+    <section>
+        <h2>Comprando muebles</h2>
+
+        <div class="compra">
+            <img src="./imagenes/canasto.png" alt="canasto de compras"> 
+            <div class="circulo">0</div>
+        </div>
+         
+        <div class="card">
+             <h3>Silla Living</h3>
+             <img src="./imagenes/silla.jpg" alt="silla">
+             <p>Una hermosa silla para su casa,donde poder relajarse</p>
+             <p>$<span>2500</span></p>
+             <button type="button">comprar</button>
+        </div>
+
+        <div class="zona2">
+            <button type="button" id="sacarItem">sacar producto</button>
+            <div class="total">
+                 <p>TOTAL:</p>
+            </div>
+        </div>
+    </section>
+
+<!--------------->
+<!-- SECCION 3 -->
+
+    <section class="contenedor">
+        <h1>Stock de Productos</h1>
+
+        <div id="lista-productos" class="grilla-productos"></div>
+
+        <button type="button" id="btn-agregar-producto">Agregar Producto </button>
+    </section>
+
+<!--------------->
+<!-- SECCION 4 -->
+
+    <section>
+        <h2>Jugando con la cancion</h2>
+        
+       <form action="">
+           <input type="text" id="inputCancion">
+           <p id="fraseCancion"> </p>
+       </form> 
+
+       <button type="button" id="btn-sacar"> sacar </button>
+
+    </section>
+
+<!--------------->
+<!-- SECCION 5 -->
+
+    <section id="SeccionDiaNoche">
+        <h2>Dia y noche</h2>
+
+        <div class="tema">
+            <h3 class="noche">noche</h3>
+            <img src="imagenes/murcielago.png" alt="murcielago" class="murcielago-png">
+        </div> 
+    </section>
+
+<!--------------->
+<!-- SECCION 6-->
+ 
+    <section id="SeccionTurnos">
+        <h2>Gestion de turnos</h2>
+
+         <label for="inputEspecialidad">Buscar por especialidad:</label>
+         <input type="text" id="inputEspecialidad" placeholder="Ej: Cardiología">
+         <button id="btnBuscarTurno">Buscar</button>
+
+        <div id="resultadoTurnos"></div>
+
+        <label for="selectDiaActual">Dia actual:</label>
+        <select id="selectDiaActual">
+            <option value="1">Lunes (1)</option>
+            <option value="2">Martes (2)</option>
+            <option value="3">Miércoles (3)</option>
+            <option value="4">Jueves (4)</option>
+            <option value="5">Viernes (5)</option>
+            <option value="6">Sábado (6)</option>
+            <option value="7">Domingo (7)</option>
+        </select>
+
+        <button id="btnProximoTurno">Proximo turno</button>
+
+        <div id="resultadoProximoTurno"></div>
+     </section>
+
+<!--------------->
+<!-- SECCION 7 -->
+
+    <section id="SeccionConfirmarContraseña">
+        <h2>Confirmando contraseña</h2>
+
+       <form id="formularioContraseña">
+            <label for="pass1">Escribir contraseña :</label>
+            <input type="password" name="password" id="pass1">
+            
+            <label for="pass2">Confirmar contraseña :</label>
+            <input type="password" name="verifyPassword" id="pass2">
+            <button type="submit">Confirmar</button>
+       </form>  
+    </section>
+
+<!---------------> 
+<!-- SECCION 8 -->
+
+    <section>
+        <h2>Taller mecánico</h2>
+
+        <input type="text" id="inputMarca" placeholder="Marca">
+        <input type="number" id="inputAño" placeholder="Año">
+        <input type="text" id="inputTitular" placeholder="Titular">
+        <button id="btnAgregarVehiculo" type="button">Agregar vehículo</button>
+    </section>
+
+<!--------------->
+<!-- SECCION 9 -->
+
+    <section>
+        <h2>Modificar stock</h2>
+
+        <input type="text" id="inputProductoStock" placeholder="Producto (ej. pluma)">
+        <input type="number" id="inputCantidadStock" placeholder="Cantidad a sacar">
+        <button id="btnModificarStock" type="button">Modificar stock</button>
+    </section>
+
+<!--------------->
+<!-- SECCION 10 -->
+
+    <section>
+        <h2>Buscar paciente</h2>
+
+        <input type="text" id="inputPaciente" placeholder="Nombre del paciente (ej. Merlin)">
+        <input type="text" id="inputVeterinario" placeholder="Veterinario (ej. Marcos)">
+        <button id="btnBuscarPaciente" type="button">Buscar paciente</button>
+
+        <div id="resultadoPaciente"></div>
+    </section>
+
+<!--------------->
+    <script src="./script.js"></script>
+</body>
+</html>
